@@ -1,0 +1,1 @@
+# VetCare Django Project Init

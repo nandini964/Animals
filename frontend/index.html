@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>VetCare Plus — Premium Animal Medicine & Doctor Consultation Platform</title>
+    <meta name="description" content="VetCare Plus is a luxury veterinary e-commerce platform. Buy FDA-certified animal medicines online, book specialist vet doctors, track deliveries live on GPS, and manage your pet's health history — all in one place." />
+    <meta name="keywords" content="veterinary medicine, animal healthcare, vet consultation, pet pharmacy, dog medicine, cat medicine, cattle antibiotics, online vet booking" />
+    <meta name="theme-color" content="#E5B869" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="VetCare Plus — Smart Animal Healthcare" />
+    <meta property="og:description" content="Buy certified medicines, book vets, and track deliveries live for your pets and livestock." />
+    <meta property="og:type" content="website" />
+
+    <!-- Google Fonts: Playfair Display + Plus Jakarta Sans + Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+
+    <style>
+      /* Prevent flash of unstyled background */
+      html, body { background-color: #0B0F19; }
+      /* Fix Leaflet z-index conflicts with modals */
+      .leaflet-pane, .leaflet-control { z-index: 1 !important; }
+      .leaflet-top, .leaflet-bottom { z-index: 2 !important; }
+      /* Smooth scroll */
+      html { scroll-behavior: smooth; }
+    </style>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
